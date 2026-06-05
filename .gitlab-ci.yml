@@ -1,0 +1,21 @@
+variables:
+  GIT_DEPTH: 0
+stages:
+  - build
+
+before_script:
+  - env
+
+code_build:
+  stage: build
+  tags:
+    - all-runner
+  script:
+    - |
+      bash ./devops/build-deploy-test.sh
+      bash ./devops/msg.sh
+  only:
+    - web
+  variables:
+    GIT_STRATEGY: fetch
+

@@ -1,0 +1,88 @@
+.pr-plan-list {
+  height: calc(100vh - 110px);
+  padding: 16px;
+
+  .right-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+  }
+
+  .search-form {
+    padding: 8px 30px 4px 0px;
+    margin-bottom: 4px;
+    border-radius: 2px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+
+    .search-actions {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    :deep(.ant-row) {
+      margin-left: 0 !important;
+      margin-right: 0 !important;
+    }
+
+    :deep(.ant-col) {
+      padding-left: 0 !important;
+    }
+  }
+
+  .table-wrapper {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    padding-bottom: 72px; // 给分页器预留空间
+
+    :deep(.ant-spin-nested-loading),
+    :deep(.ant-table-wrapper),
+    :deep(.ant-table),
+    :deep(.ant-table-container) {
+      height: 100%;
+    }
+
+    :deep(.ant-table-pagination) {
+      display: flex;
+      justify-content: flex-end;
+      padding-right: 20px;
+    }
+
+    .table-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin: 8px 0;
+      margin-right: 84px;
+    }
+  }
+}
+
+.pr-plan-list .search-form .search-actions {
+  display: block;
+  padding-left: 40px;
+}
+
+// 移动端适配
+@media (max-width: 768px) {
+  .pr-plan-list {
+    padding: 8px;
+
+    .search-form {
+      padding: 8px;
+    }
+
+    .search-actions-col {
+      .search-actions {
+        justify-content: center;
+        margin-top: 8px;
+      }
+    }
+
+    .table-actions {
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  }
+}

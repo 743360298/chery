@@ -1,0 +1,78 @@
+.pr-check-library {
+  .left-content {
+    height: 100%;
+    border-right: 1px solid #e8e8e8;
+    padding: 0;
+    transition: all 0.3s ease;
+
+    &.collapsed {
+      .left-content-list {
+        display: none;
+      }
+
+      .left-title-text {
+        display: none;
+      }
+    }
+
+    .left-title-box {
+      border-bottom: 1px solid #e8e8e8;
+      height: 50px;
+      line-height: 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .left-title-text {
+      font-size: 16px;
+      font-weight: 600;
+      padding: 16px;
+      line-height: 30px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .collapse-btn {
+      margin-right: 10px;
+      font-size: 12px;
+    }
+  }
+
+  .left-content-list {
+    padding: 16px 0;
+    height: calc(100vh - 200px);
+    overflow-x: auto;
+  }
+
+  .cssz-basic-table-header__toolbar {
+    display: none;
+  }
+
+  .cssz-basic-table-header__tableTitle {
+    display: flex;
+    justify-content: end;
+  }
+
+  .ant-tabs-nav {
+    width: 100%;
+  }
+
+  .ant-form-item {
+    margin-bottom: 0;
+  }
+
+  .left-panel-container {
+    transition: all 0.3s ease;
+  }
+
+  .ellipsis-text {
+    display: inline-block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    vertical-align: middle;
+  }
+}

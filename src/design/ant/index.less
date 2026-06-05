@@ -1,0 +1,438 @@
+@import './pagination.less';
+@import './input.less';
+@import '../color.less';
+
+@import './btn.less';
+@import './step.less';
+
+// @import './table.less';
+
+// TODO beta.11 fix
+.ant-col {
+  width: 100%;
+}
+
+.ant-image-preview-root {
+  img {
+    display: unset;
+  }
+}
+
+/*span.anticon:not(.app-iconify) {
+  vertical-align: 0.125em !important;
+}*/
+
+.ant-back-top {
+  right: 20px;
+  bottom: 20px;
+}
+
+.collapse-container__body {
+  > .ant-descriptions {
+    margin-left: 6px;
+  }
+}
+
+.ant-image-preview-operations {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.ant-popover {
+  &-content {
+    box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+  }
+}
+
+.hidden {
+  display: none !important;
+}
+
+// =================================
+// ==============modal message======
+// =================================
+.modal-icon-warning {
+  color: @warning-color !important;
+}
+
+.modal-icon-success {
+  color: @success-color !important;
+}
+
+.modal-icon-error {
+  color: @error-color !important;
+}
+
+.modal-icon-info {
+  color: @primary-color !important;
+}
+
+.ant-checkbox-checked .ant-checkbox-inner::after,
+.ant-tree-checkbox-checked .ant-tree-checkbox-inner::after {
+  border-top: 0 !important;
+  border-left: 0 !important;
+}
+
+.ant-modal {
+  .ant-modal-close {
+    // position: absolute;
+    // top: 0;
+    // right: 0;
+    top: 13px;
+
+    width: auto;
+    height: auto;
+  }
+  .ant-modal-content {
+    padding: 0;
+  }
+
+  .ant-modal-body {
+    padding: 0;
+    max-height: calc(100vh - 210px);
+    overflow-y: auto;
+  }
+}
+
+.ant-input-affix-wrapper > input.ant-input {
+  font-size: 14px;
+}
+
+.ant-pagination-options-size-changer.ant-select {
+  display: inline-block;
+  width: auto;
+}
+
+.ant-tree-select-dropdown .ant-select-tree .ant-select-tree-list-holder-inner {
+  align-items: stretch;
+}
+
+.ant-list .ant-list-item {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.ant-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  color: #000000d9;
+}
+/** anticon-down跟3.x保持一致*/
+.ant-dropdown-trigger > .anticon.anticon-down,
+.ant-dropdown-link > .anticon.anticon-down,
+.ant-dropdown-button > .anticon.anticon-down {
+  font-size: 10px;
+  vertical-align: baseline;
+}
+/** 表格排序箭头尺寸保持跟3.x一致 */
+.ant-table-wrapper .ant-table-column-sorter-up,
+.ant-table-wrapper .ant-table-column-sorter-down {
+  font-size: 11px;
+}
+/** 表格头部文字颜色跟3.x版本保持一致 */
+.ant-table-wrapper .ant-table-thead > tr > td {
+  color: #000000d9;
+  font-weight: 500;
+}
+
+.ant-table-wrapper .ant-table-thead > tr > th {
+  color: #555555;
+  font-weight: bold;
+}
+
+html[data-theme='dark'] .ant-table-wrapper .ant-table-thead > tr > th,
+.ant-table-wrapper .ant-table-thead > tr > td {
+  color: rgba(255, 255, 255, 0.65);
+}
+/** 下拉菜单文字和图标折叠了 */
+.ant-dropdown .ant-dropdown-menu .ant-dropdown-menu-title-content,
+.ant-dropdown-menu-submenu .ant-dropdown-menu .ant-dropdown-menu-title-content {
+  flex: auto;
+  white-space: nowrap;
+}
+// 禁用状态的下拉框样式
+.ant-select-disabled {
+  .ant-select-selector {
+    // background-color: #f5f7fa;
+    // border: 1px solid #ebeef5;
+    cursor: default;
+    // padding-left: 0 !important;
+    color: @text-color-detail-dark !important;
+  }
+
+  .ant-select-arrow {
+    display: none !important;
+  }
+
+  .ant-select-selection-item {
+    // background: transparent !important;
+    // border-color: transparent !important;
+    // padding-left: 0;
+  }
+
+  .ant-select-selection-placeholder {
+    display: none !important;
+  }
+}
+
+// 禁用状态的文本框样式
+.ant-input[disabled] {
+  // background-color: #f5f7fa;
+  // border-color: #ebeef5;
+  color: @text-color-detail-dark !important;
+  // padding-left: 0;
+  resize: none;
+
+  &::placeholder {
+    color: transparent;
+  }
+}
+
+textarea[disabled] {
+  resize: none;
+}
+.disable-item .ant-input-textarea-show-count::after::after {
+  display: none !important;
+}
+// 禁用状态的单选框样式
+.ant-radio-wrapper-disabled {
+  // background-color: transparent !important;
+  // border-color: transparent !important;
+  // padding-left: 0;
+}
+
+// 禁用状态的多选框样式
+.ant-checkbox-wrapper-disabled {
+  span {
+    color: @text-color-detail-dark;
+  }
+}
+
+// 禁用状态的日期选择框样式
+.ant-picker-disabled {
+  // background-color: transparent !important;
+  // border-color: transparent !important;
+  color: @text-color-detail-dark !important;
+  // padding-left: 0;
+
+  input[disabled] {
+    color: @text-color-detail-dark !important;
+
+    &::placeholder {
+      color: transparent;
+    }
+  }
+
+  .ant-picker-suffix {
+    display: none;
+  }
+}
+
+// 人员选择器禁用状态
+.ant-input-affix-wrapper-disabled {
+  // background-color: transparent !important;
+  // border-color: transparent !important;
+  // padding-left: 0 !important;
+
+  .ant-input-suffix {
+    display: none !important;
+  }
+}
+// 详情页禁用状态
+.view-only {
+  // 禁用状态的下拉框样式
+  .ant-select-disabled {
+    .ant-select-selector {
+      background-color: transparent !important;
+      border-color: transparent !important;
+      cursor: default;
+      padding-left: 0 !important;
+      color: @text-color-detail-dark !important;
+    }
+
+    .ant-select-arrow {
+      display: none !important;
+    }
+
+    .ant-select-selection-item {
+      background: transparent !important;
+      border-color: transparent !important;
+      padding-left: 0;
+    }
+
+    .ant-select-selection-placeholder {
+      display: none !important;
+    }
+  }
+
+  // 禁用状态的文本框样式
+  .ant-input[disabled] {
+    background-color: transparent;
+    border-color: transparent !important;
+    color: @text-color-detail-dark !important;
+    padding-left: 0;
+    resize: none;
+
+    &::placeholder {
+      color: transparent;
+    }
+  }
+
+  textarea[disabled] {
+    resize: none;
+  }
+  .disable-item .ant-input-textarea-show-count::after::after {
+    display: none !important;
+  }
+  // 禁用状态的单选框样式
+  .ant-radio-wrapper-disabled {
+    background-color: transparent !important;
+    border-color: transparent !important;
+    padding-left: 0;
+  }
+
+  // 禁用状态的多选框样式
+  .ant-checkbox-wrapper-disabled {
+    span {
+      color: @text-color-detail-dark;
+    }
+  }
+
+  // 禁用状态的日期选择框样式
+  .ant-picker-disabled {
+    background-color: transparent !important;
+    border-color: transparent !important;
+    color: @text-color-detail-dark !important;
+    padding-left: 0;
+
+    input[disabled] {
+      color: @text-color-detail-dark !important;
+
+      &::placeholder {
+        color: transparent;
+      }
+    }
+
+    .ant-picker-suffix {
+      display: none;
+    }
+  }
+
+  // 人员选择器禁用状态
+  .ant-input-affix-wrapper-disabled {
+    background-color: transparent !important;
+    border-color: transparent !important;
+    padding-left: 0 !important;
+
+    .ant-input-suffix {
+      display: none !important;
+    }
+  }
+
+  .ant-form-item-required::before {
+    display: none !important;
+  }
+}
+
+// 上传组件禁用状态
+.ant-upload-select.ant-upload-select-picture-card.ant-upload-disabled {
+  display: none !important;
+}
+
+.ant-btn.is-disabled {
+  display: none !important;
+}
+
+.ant-input-affix-wrapper-textarea-with-clear-btn {
+  .ant-input-clear-icon {
+    background-color: @white;
+  }
+}
+html[data-theme='dark'] .ant-input-affix-wrapper-textarea-with-clear-btn {
+  .ant-input-clear-icon {
+    background-color: #141414;
+  }
+}
+
+.ant-table-pagination.ant-pagination {
+  .ant-pagination-item-active,
+  .ant-pagination-item-active:hover {
+    background-color: @primary-color;
+    border-color: transparent;
+    a {
+      color: @white;
+    }
+  }
+  .ant-pagination-item:not(.ant-pagination-item-active) {
+    background-color: transparent !important;
+    border-color: transparent;
+  }
+  .ant-pagination-prev,
+  .ant-pagination-next,
+  .ant-pagination-item {
+    margin: 0 4px;
+  }
+}
+
+.tox .tox-tbtn__select-label {
+  font-size: 14px;
+}
+
+.tox .tox-tbtn--select {
+  width: 80px !important;
+}
+
+.tox .tox-collection__item-label {
+  font-size: 14px !important;
+}
+
+html[data-theme='light'] {
+  .ant-form:not(.cssz-form-detail-effect) {
+    .ant-select.ant-select-disabled {
+      .ant-select-selection-item {
+        color: @text-color-detail-dark !important;
+        // color: rgba(51, 51, 51, 0.25);
+        .ant-select-selection-item-content {
+          color: @text-color-detail-dark;
+        }
+      }
+    }
+    .ant-input-number.ant-input-number-disabled {
+      .ant-input-number-input {
+        color: @text-color-detail-dark;
+      }
+    }
+  }
+}
+
+html[data-theme='dark'] {
+  .ant-form:not(.cssz-form-detail-effect) {
+    .ant-input-number.ant-input-number-disabled {
+      .ant-input-number-input {
+        color: rgba(255, 255, 255, 0.5);
+      }
+    }
+  }
+
+  .ant-collapse-header {
+    background-color: rgba(255, 255, 255, 0.25) !important;
+  }
+  // 针对暗黑主题下的详情字体颜色适配
+  .ant-input[disabled],
+  .ant-picker-disabled input[disabled],
+  .ant-select-disabled .ant-select-selection-item,
+  .disable-item .cs-textarea-view,
+  .ant-checkbox-wrapper-disabled span {
+    color: @text-color-detail-dark !important;
+  }
+}
+
+.ant-steps-vertical .ant-steps-item-title {
+  font-weight: bold;
+}
+
+// get tooltip to show a wider content
+.ant-tooltip {
+  max-width: 400px !important;
+}

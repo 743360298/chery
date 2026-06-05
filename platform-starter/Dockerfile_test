@@ -1,0 +1,16 @@
+FROM nginx:alpine
+
+ARG ENV
+
+# 配置时区（精简版）
+RUN apk add --no-cache tzdata && \
+    cp /usr/share/zoneinfo/Asia/Shanghai /etc/localtime && \
+    echo "Asia/Shanghai" > /etc/timezone
+
+# 复制Nginx配置+脚本构建好的dist产物（核心：直接复用外部产物）
+COPY platform-starter/nginx.conf /etc/nginx/nginx.conf
+COPY platform-starter/default-${ENV}.conf /etc/nginx/conf.d/default.conf
+COPY dist /usr/share/nginx/html
+
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]

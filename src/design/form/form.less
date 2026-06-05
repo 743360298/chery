@@ -1,0 +1,84 @@
+.form-footer {
+  width: 100%;
+  position: sticky;
+  bottom: 0;
+  background-color: @component-background;
+  border-top: solid 1px @component-background;
+  padding: 15px 0;
+  z-index: 9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .ant-btn {
+    margin: 0 10px;
+  }
+}
+
+.form-footer .cancel-btn {
+  background-color: #9a9a9a;
+
+  &:hover {
+    background-color: #c2c2c2;
+  }
+}
+
+.dark {
+  .form-footer {
+    background-color: #141414 !important;
+    border-top: none;
+  }
+}
+
+.cs-more-form-btn,
+.cs-more-search-btn {
+  .anticon-down {
+    margin-right: 5px;
+    -moz-transition: -moz-transform 0.5s;
+    -o-transition: -o-transform 0.5s;
+    transition: transform 0.5s;
+
+    /* Firefox 4 */
+    -webkit-transition: -webkit-transform 0.5s; /* Safari 和 Chrome */
+  }
+
+  .active {
+    transform: rotate(180deg);
+  }
+}
+.slide-fade-enter-active {
+  transition: all 0.4s ease;
+}
+
+.slide-fade-leave-active {
+  transition: all 0.4s ease;
+}
+
+.slide-fade-enter-from {
+  max-height: 0;
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+.slide-fade-enter-to {
+  max-height: 1000px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slide-fade-leave-from {
+  max-height: 1000px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slide-fade-leave-to {
+  max-height: 0;
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+.ant-input-textarea-show-count::after {
+  position: absolute;
+  bottom: -24px;
+  right: 10px;
+}
